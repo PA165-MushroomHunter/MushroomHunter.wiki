@@ -8,7 +8,7 @@
 * Things that need to be done are specified in [Issues](https://github.com/PA165-MushroomHunter/MushroomHunter/issues). When you pick a task, register yourself for it. 
 * If you commit something right that would make Travis fail (e.g. unit tests for things that are not implemented yet), comment them out. 
 * When you implement things others have been waiting for, uncomment the code (unit tests).
-
+* Write javadocs and use the ``@author`` tag (required in the assignment).
 
 # Working on issues
 
