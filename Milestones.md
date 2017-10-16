@@ -1,5 +1,15 @@
 # Milestones
 
+## Schedule
+| Date | Task |
+|------|------|
+| 02-06.10 | Definition of the teams |
+| 09-13.10 | Selection of projects (team-leaders register) |
+| 13.10	 | First Milestone requirements announced |
+| 30.10 | First Milestone deadline (reviews posted: 3.11) |
+| 27.11| Second Milestone deadline (reviews posted: 1.12) |
+|18.12 | Third Milestone deadline (reviews posted: 21.12) |
+
 ## 1-st Milestone
 ### Time Schedule
 1st milestone project done: **Mon 30.10. 23:59**
