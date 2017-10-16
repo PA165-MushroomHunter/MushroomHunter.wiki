@@ -10,7 +10,7 @@
 | 27.11| Second Milestone deadline (reviews posted: 1.12) |
 |18.12 | Third Milestone deadline (reviews posted: 21.12) |
 
-## 1-st Milestone
+## Milestone #1
 ### Time Schedule
 1st milestone project done: **Mon 30.10. 23:59**
 1st milestone evaluation submitted: **Fri 3. 11. 23:59**
