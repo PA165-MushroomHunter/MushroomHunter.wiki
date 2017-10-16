@@ -1,7 +1,7 @@
 # Repository rules
 
 * Direct pushing to ``master`` branch in the main project is disabled - use pull requests to submit your changes.
-* Keep pull requests small - 1-2 commits, **one issue** per pull request, however small.
+* Keep pull requests small: 1-2 commits, **one issue** per pull request, however small.
 * Pull with rebase in your fork (eliminates many unnecessary merge commits).
 * Travis CI is set up in the main project. The project will be verified for each pull request (build, tests).
 * **If you want and have the time, review pull requests of others**. 
