@@ -12,11 +12,11 @@
 
 # Working on issues
 
-* Work in your own **fork** of the main project.
-* Create a _feature branch_ for each thing you want to change or add (``git checkout -b branch_name``).
-* (Optional, but recommended if you know how) When you are finished with the issue, clean up the feature branch (``git rebase -i HEAD~NUMBER``).
-* Create a pull request in the main project
-* Wait for review, resolve issues if necessary. If everything is okay (Travis + reviews), the pull request will be _merged_.
+Work in your own **fork** of the main project.
+1. Create a _feature branch_ for each thing you want to change or add (``git checkout -b branch_name``).
+2. (Optional, but recommended if you know how) When you are finished with the issue, clean up the feature branch (``git rebase -i HEAD~NUMBER``).
+3. Create a pull request in the main project
+4. Wait for review, resolve issues if necessary. If everything is okay (Travis + reviews), the pull request will be _merged_.
 
 # Working with a project fork
 ## General
