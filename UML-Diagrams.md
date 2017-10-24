@@ -1,5 +1,5 @@
 # Use case diagram
+![Use case MushroomHunter](https://ibb.co/ceKmO6)
 
-![](./img/useCase.png)
 # Class diagram
 ![](./img/class.png)
