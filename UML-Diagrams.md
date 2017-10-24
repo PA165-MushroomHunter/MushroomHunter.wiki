@@ -1,5 +1,5 @@
 # Use case diagram
-![](./img/mushroom.jpg)
+![](./img/mushroom.png)
 
 # Class diagram
 ![](./img/class.png)
