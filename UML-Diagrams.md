@@ -1,5 +1,5 @@
 # Use case diagram
-![https://ibb.co/ceKmO6](https://ibb.co/ceKmO6)
+![](./img/mushroom.jpg)
 
 # Class diagram
 ![](./img/class.png)
