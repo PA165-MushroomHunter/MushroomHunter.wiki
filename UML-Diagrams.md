@@ -2,4 +2,4 @@
 ![](./img/mushroom.png)
 
 # Class diagram
-![](./img/class.png)
+![](./img/mHunterClass.png)
