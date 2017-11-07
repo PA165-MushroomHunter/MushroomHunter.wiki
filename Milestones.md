@@ -11,12 +11,12 @@
 |18.12 | Third Milestone deadline (reviews posted: 21.12) |
 
 
-##Milestone #2
+## Milestone #2
 ### Time Schedule
 * project done: Mon 27.11.2017 23:59
 * evaluation submitted: Fri 01.12.2017 23:59
 
-###Project Requirements:
+### Project Requirements:
 
 * Implement Facade layer interfaces and implementations.
    * Everything that should happen in the system must be available through these interfaces (create entities, deleting them etc);
