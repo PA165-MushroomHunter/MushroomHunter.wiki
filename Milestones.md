@@ -15,7 +15,7 @@
 * project done: Mon 18.12.2017 23:59
 * evaluation submitted: Fri 22.12.2017 23:59
 
-###Project Requirements:
+### Project Requirements:
 
 * User interface
   * To start the web application you have to configure maven plugin (tomcat7 or jetty). It is very important that it’s super easy to start the web application from command line. So for example using tomcat7 plugin, the following sequence of commands should start the web application: “mvn clean install && cd web && mvn tomcat7:run”
@@ -41,7 +41,7 @@
   * Registration is NOT required. You can prefill the users and their passwords in the database.
   * Password should not be saved in the database in open form.
 
-###Evaluation Checklist:
+### Evaluation Checklist:
 * The maximum number of points that you can assign for this milestone are 10 points;
   * Make sure to test the application mainly from the user perspective. Your evaluation report should list bugs in the system. This buglist will be used during final defense to make sure they are not present anymore;
   * -1 points if it is not possible to compile the project and run tests using “mvn clean install”;
